@@ -1,0 +1,89 @@
+
+center {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+
+table {
+    border-collapse: collapse;
+    width: 95%;
+    max-width: 1200px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+thead {
+    background-color: #34495e;
+    color: #ecf0f1;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+th, td {
+    padding: 15px 12px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+tbody tr:hover {
+    background-color: #f1f1f1;
+}
+
+
+td a {
+    background-color: #27ae60;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: background 0.3s;
+}
+
+td a:hover {
+    background-color: #2ecc71;
+}
+.delete {
+    background-color: #e74c3c;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: background 0.3s;
+    border: none;
+    margin-top: 5px;
+}
+.delete:hover {
+    background-color: #c0392b;
+}
+.update {
+    background-color: #3498db;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: background 0.3s;
+    border: none;
+    margin-top: 5px;
+}
+.update:hover {
+    background-color: #2980b9;
+}
+.insert{
+    background-color: #f5b041;
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: background 0.3s;
+    margin-left: 1100px;
+    border: none;
+    font-weight: bold;
+}
+
+.insert:hover {
+   background-color: #d68910;
+}
